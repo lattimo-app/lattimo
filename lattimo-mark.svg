@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="240" height="240">
+  <!-- Знак Lattimo: три уложенные плитки и четвёртая, которую как раз кладут на место. -->
+  <rect x="1.5" y="1.5" width="9.4" height="9.4" rx="2.4" fill="#1b1a18"/>
+  <rect x="1.5" y="13.1" width="9.4" height="9.4" rx="2.4" fill="#1b1a18"/>
+  <rect x="13.1" y="13.1" width="9.4" height="9.4" rx="2.4" fill="#1b1a18"/>
+  <rect x="13.4" y="1.2" width="9.4" height="9.4" rx="2.4" fill="#c9432a" transform="rotate(14 18.1 5.9)"/>
+</svg>
